@@ -13,8 +13,8 @@ const PROFILE = {
   linkedinUrl: "https://www.linkedin.com/in/nahush-shrivatsa/",
   scholar: "scholar.google.com/citations?user=cUALGg0AAAAJ",
   scholarUrl: "https://scholar.google.com/citations?user=cUALGg0AAAAJ&hl=en",
-  resumeUrl: "./nahush_resume.pdf",
   // ?v= busts browser + CDN caches whenever the file is replaced. Bump on change.
+  resumeUrl: "./nahush_resume.pdf?v=2",
   photo: "./me.jpg?v=2",
 };
 
@@ -38,7 +38,7 @@ const EDUCATION = [
     degree: "M.S. Computer Science",
     years: "2025 — 2027",
     loc: "New York, NY",
-    did: "Building agent-based models of urban mobility at the RUN Lab, plus real-time neural imaging pipelines and network switch benchmarking at NYU IT's High Speed Research Network.",
+    did: "Building agent-based simulations of recommender-shaped urban travel at the RUN Lab, and leading projects and network engineering (BGP EVPN, VXLAN, switch power benchmarking) at NYU IT's High Speed Research Network.",
   },
   {
     school: "University of Washington",
@@ -57,17 +57,17 @@ const EDUCATION = [
 const EXPERIENCE = [
   {
     year: "2026 — now",
-    role: "Technical Program Lead",
+    role: "Technical Program Lead & Network Engineer",
     company: "NYU IT · HSRN",
-    desc: "I manage concurrent technical projects across 6 teams of 40+ students, resolving technical challenges, allocating resources, and ensuring deliverables are submitted on time. Previously, I built a real-time ML pipeline that processes neuronal fluorescence imaging and benchmarked power consumption across NYU's enterprise network switches.",
+    desc: "I direct 6 team leaders and 40+ students across 12 networking, AR/VR, and robotics projects. I configured BGP EVPN with VXLAN overlays and ESI multihoming across Celestica DS4000 switches to inform a large-scale vendor order, and built a Prometheus-backed tool that projects network-wide energy use from measured per-port power draw. I also assembled a CaImAn + FIOLA pipeline for the Fenton Lab that turns neuronal fluorescence imaging into real-time activity signals.",
     loc: "New York, NY",
     current: true,
   },
   {
-    year: "2025 — now",
+    year: "2026 — now",
     role: "Graduate Researcher",
     company: "RUN Lab · NYU CUSP",
-    desc: "I build large-scale agent-based models that simulate how algorithmic curation reshapes urban mobility. First-author paper submitted to ACM GeoSim'26. I also provisioned and now administer the lab's research infrastructure.",
+    desc: "First-author paper GeoRecSim won Best Paper Runner-Up at the ACM SIGSPATIAL 2026 GeoSim workshop. I built the FastAPI backend and React visualization for an open-source agent-based simulation of how recommender systems shape urban travel, streaming live agent movement over an OpenStreetMap road network. I also proposed and maintain the lab's compute server (Ubuntu, PostgreSQL + PostGIS) for large-scale census and mobility data.",
     loc: "New York, NY",
     current: true,
   },
@@ -75,22 +75,29 @@ const EXPERIENCE = [
     year: "2024 — 2025",
     role: "Lead Software Engineer",
     company: "Washington Tunneling",
-    desc: "Wrote the complete C++ firmware driving the sensors and actuators on a tunnel boring machine. Architected a fault-tolerant serial protocol connecting the ESP32 to a Python control server.",
+    desc: "Sole embedded engineer for a tunnel boring machine, writing the full C++ stack on ESP32 microcontrollers for closed-loop real-time motor control and telemetry. Designed the serial protocol and Python server bridging the microcontrollers to a TypeScript frontend for low-latency commands and live data.",
     loc: "Seattle, WA",
   },
   {
     year: "2024 — 2025",
     role: "Undergraduate Researcher",
     company: "Golub Lab · UW",
-    desc: "Modeled population-level activity in motor cortex recordings using recurrent neural networks. Built a modular PyTorch and Hydra platform for running large-scale parameter sweeps on SLURM clusters.",
+    desc: "Replicated Mante et al. (2013), training recurrent neural networks to recover the low-dimensional dynamics underlying decision-making in prefrontal cortex. Built a modular, SLURM-friendly PyTorch + Hydra platform fusing custom RNNs with biomechanical simulations.",
     loc: "Seattle, WA",
   },
   {
     year: "2024",
     role: "Software Engineer Intern II",
     company: "Nokia",
-    desc: "Built a KPI analytics pipeline on MongoDB, Flask, and Grafana. Administered OpenShift infrastructure running Docker and Kubernetes workloads, and shipped a Llama 3 RAG application for document analysis.",
+    desc: "Developed a Customer Experience Index that distills large KPI datasets into a single actionable score using MongoDB, a Python Flask app, and Grafana dashboards, cutting ~60% of analyst time per report. Led OpenShift administration, deploying 10+ containerized workloads and 4 GitLab CI/CD pipelines.",
     loc: "Dubai, UAE",
+  },
+  {
+    year: "2024 — 2025",
+    role: "Undergraduate Teaching Assistant",
+    company: "Allen School · UW",
+    desc: "TA for Programming Languages (types, scope, semantics, ASTs in OCaml, Ruby, and Scheme) and Systems Architecture (pointers, caches, x86 assembly) to 75+ students, and delivered guest lectures to 80+.",
+    loc: "Seattle, WA",
   },
   {
     year: "2023",
@@ -121,8 +128,8 @@ const PROJECTS = [
     id: "home-server",
     title: "Home Server",
     year: "2025",
-    summary: "Self-hosted multi-service stack running 15+ Docker containers across isolated domains with zero-trust remote access. Currently hosting this site!",
-    tags: ["Docker", "WireGuard", "Tailscale"],
+    summary: "15+ Docker containers across isolated network stacks on a Raspberry Pi 5, with zero-downtime rolling updates via systemd and remote access over Tailscale. Currently hosting this site!",
+    tags: ["Docker", "WireGuard", "Caddy"],
     href: "https://github.com/nahvats",
   },
   {

@@ -309,11 +309,13 @@ function Terminal({ open, onClose, onNav, onTheme, currentTheme, onMode, current
         if (arg === 'resume.txt' || arg === 'resume') {
           print([
             "─── nahush_shrivatsa.resume ───────────────",
-            "now      researcher + engineer · nyu hsrn",
+            "now      program lead + network eng · nyu hsrn",
+            "         graduate researcher · nyu run lab",
             "prev     golub lab · washington tunneling",
             "         nokia · jacobs · techcarrot",
+            "award    best paper runner-up · geosim '26",
             "stack    python · C++ · java · pytorch · ts",
-            "         docker · SQL · linux",
+            "         docker · k8s · SQL · linux · bgp evpn",
             "─────────────────────────────────────────",
           ]);
         } else {
